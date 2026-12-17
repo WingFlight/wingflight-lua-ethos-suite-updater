@@ -1,3 +1,8 @@
+## 0.0.27
+
+- Build the macOS Apple Silicon updater on GitHub's macos-15 runner, as macos-14 is retired.
+- Describe the updater as cross-platform in the README.
+
 ## 0.0.26
 
 - Version bump for release alignment; no updater-relevant changes this cycle.
